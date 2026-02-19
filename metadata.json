@@ -1,0 +1,33 @@
+{
+  "id": "quantum-phase-estimation",
+  "name": "Quantum Phase Estimation",
+  "category": "transform",
+  "description": "Estimate the eigenphase \u03c6=1/8 of the T gate: U|\u03c8\u27e9=e^{i2\u03c0\u03c6}|\u03c8\u27e9 using 3 counting qubits.",
+  "long_description": "Quantum Phase Estimation (QPE) estimates the eigenphase \u03c6 of a unitary U given an eigenstate |\u03c8\u27e9. It is used in Shor's factoring, HHL, and quantum chemistry simulations. The circuit superimposes counting qubits, applies controlled-U^(2^k) for each, then performs an inverse QFT to extract the binary representation of \u03c6. This circuit uses U=T (phase \u03c0/4), eigenstate |1\u27e9, so \u03c6=1/8. Expected output: |001\u27e9 (binary 0.001 = 1/8 in big-endian).",
+  "difficulty": "advanced",
+  "qubit_count": 4,
+  "clbit_count": 3,
+  "gate_count": 16,
+  "depth": 10,
+  "tags": [
+    "qpe",
+    "phase-estimation",
+    "eigenvalue",
+    "subroutine",
+    "shor"
+  ],
+  "circuit_formats": [
+    "qasm2"
+  ],
+  "source_file": "circuit.qasm",
+  "expected_output": "|001\u27e9 in counting register (\u03c6 = 1/8 = 0.001 in binary)",
+  "references": [
+    {
+      "title": "Kitaev, A.Y. (1995). Quantum measurements and the Abelian Stabilizer Problem. arXiv:quant-ph/9511026",
+      "url": "https://arxiv.org/abs/quant-ph/9511026"
+    }
+  ],
+  "author": "OpenQC Community",
+  "license": "MIT",
+  "version": "1.0.0"
+}
