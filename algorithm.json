@@ -1,0 +1,28 @@
+{
+  "slug": "qpe",
+  "name": "Quantum Phase Estimation",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Estimate the eigenphase of the T gate using 3 counting qubits.",
+  "industries": [
+    "education"
+  ],
+  "techniques": [
+    "gate"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "circuit",
+  "qubit_count": 4,
+  "tags": [
+    "qpe",
+    "phase-estimation",
+    "eigenvalue"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "year_introduced": 1995
+  }
+}
